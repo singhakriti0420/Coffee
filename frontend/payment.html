@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment | Coffee Shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand"><a href="index.html">Coffee Shop</a></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="orders.html">My Orders</a>
+      <a href="admin.html">Admin</a>
+      <a id="nav-auth" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="page-container payment-page">
+    <div class="page-header">
+      <div>
+        <h1>Complete your payment</h1>
+        <p>Enter your card details to confirm the order.</p>
+      </div>
+    </div>
+
+    <div class="payment-grid">
+      <section class="payment-detail-card" id="payment-order-details"></section>
+      <section class="payment-form-card">
+        <form id="payment-form" onsubmit="completePayment(event)">
+          <div class="form-group">
+            <label for="card-name">Cardholder name</label>
+            <input id="card-name" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="card-number">Card number</label>
+            <input id="card-number" type="text" placeholder="1234 5678 9012 3456" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group half">
+              <label for="card-expiry">Expiry</label>
+              <input id="card-expiry" type="text" placeholder="MM/YY" required />
+            </div>
+            <div class="form-group half">
+              <label for="card-cvc">CVC</label>
+              <input id="card-cvc" type="text" placeholder="123" required />
+            </div>
+          </div>
+          <button class="btn" type="submit">Pay Now</button>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
